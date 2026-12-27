@@ -1,0 +1,6 @@
+{
+  "appId": "com.viceempire.game",
+  "appName": "Vice Empire",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
